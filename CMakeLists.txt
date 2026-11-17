@@ -8,7 +8,7 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 include_directories(SYSTEM ${LLVM_INCLUDE_DIRS} ${MLIR_INCLUDE_DIRS})
 add_definitions(${LLVM_DEFINITIONS})
 
-add_executable(rms-opt src/main.cpp)
+add_executable(rms-opt src/main.cpp src/Match.cpp src/Emit.cpp src/FusePass.cpp)
 target_link_libraries(rms-opt PRIVATE
   MLIROptLib MLIRArithDialect MLIRFuncDialect MLIRLinalgDialect
   MLIRMathDialect MLIRMemRefDialect MLIRSCFDialect MLIRTensorDialect)
