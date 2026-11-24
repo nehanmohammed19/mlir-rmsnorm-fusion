@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="870" height="434"
+     viewBox="0 0 870 434" role="img" aria-labelledby="title desc">
+<title id="title">External residual traffic by scratch budget</title>
+<desc id="desc">Three workloads show external traffic dropping to zero when their scratch budget can hold one complete residual row.</desc>
+<rect width="870" height="434" rx="14" fill="#f5f7fa"/>
+<g font-family="system-ui, sans-serif" fill="#182538">
+<text x="24" y="42" font-size="24" font-weight="700">External residual traffic</text>
+<text x="24" y="68" font-size="14">Analytical estimate by workload and scratch budget</text>
+<path d="M 220.0 96 V 349" stroke="#d9e0ea"/>
+<text x="220.0" y="370" font-size="11" text-anchor="middle">32</text>
+<path d="M 278.5 96 V 349" stroke="#d9e0ea"/>
+<text x="278.5" y="370" font-size="11" text-anchor="middle">64</text>
+<path d="M 337.0 96 V 349" stroke="#d9e0ea"/>
+<text x="337.0" y="370" font-size="11" text-anchor="middle">128</text>
+<path d="M 395.5 96 V 349" stroke="#d9e0ea"/>
+<text x="395.5" y="370" font-size="11" text-anchor="middle">256</text>
+<path d="M 454.0 96 V 349" stroke="#d9e0ea"/>
+<text x="454.0" y="370" font-size="11" text-anchor="middle">512</text>
+<path d="M 512.5 96 V 349" stroke="#d9e0ea"/>
+<text x="512.5" y="370" font-size="11" text-anchor="middle">1K</text>
+<path d="M 580.9 96 V 349" stroke="#d9e0ea"/>
+<text x="580.9" y="370" font-size="11" text-anchor="middle">2.25K</text>
+<path d="M 629.5 96 V 349" stroke="#d9e0ea"/>
+<text x="629.5" y="370" font-size="11" text-anchor="middle">4K</text>
+<path d="M 688.0 96 V 349" stroke="#d9e0ea"/>
+<text x="688.0" y="370" font-size="11" text-anchor="middle">8K</text>
+<path d="M 805.0 96 V 349" stroke="#d9e0ea"/>
+<text x="805.0" y="370" font-size="11" text-anchor="middle">32K</text>
+<text x="24" y="127" font-size="15" font-weight="700">7 × 16</text>
+<text x="24" y="149" font-size="12">1.3125 KiB baseline</text>
+<path d="M 220.0 109.0 H 278.5 V 149.0 H 337.0 V 149.0 H 395.5 V 149.0 H 454.0 V 149.0 H 512.5 V 149.0 H 580.9 V 149.0 H 629.5 V 149.0 H 688.0 V 149.0 H 805.0 V 149.0" stroke="#0e7490" stroke-width="3" fill="none"/>
+<circle cx="220.0" cy="109.0" r="3.3" fill="#0e7490"/>
+<circle cx="278.5" cy="149.0" r="3.3" fill="#0e7490"/>
+<circle cx="337.0" cy="149.0" r="3.3" fill="#0e7490"/>
+<circle cx="395.5" cy="149.0" r="3.3" fill="#0e7490"/>
+<circle cx="454.0" cy="149.0" r="3.3" fill="#0e7490"/>
+<circle cx="512.5" cy="149.0" r="3.3" fill="#0e7490"/>
+<circle cx="580.9" cy="149.0" r="3.3" fill="#0e7490"/>
+<circle cx="629.5" cy="149.0" r="3.3" fill="#0e7490"/>
+<circle cx="688.0" cy="149.0" r="3.3" fill="#0e7490"/>
+<circle cx="805.0" cy="149.0" r="3.3" fill="#0e7490"/>
+<text x="24" y="211" font-size="15" font-weight="700">32 × 64</text>
+<text x="24" y="233" font-size="12">24 KiB baseline</text>
+<path d="M 220.0 193.0 H 278.5 V 193.0 H 337.0 V 193.0 H 395.5 V 233.0 H 454.0 V 233.0 H 512.5 V 233.0 H 580.9 V 233.0 H 629.5 V 233.0 H 688.0 V 233.0 H 805.0 V 233.0" stroke="#a04b00" stroke-width="3" fill="none"/>
+<circle cx="220.0" cy="193.0" r="3.3" fill="#a04b00"/>
+<circle cx="278.5" cy="193.0" r="3.3" fill="#a04b00"/>
+<circle cx="337.0" cy="193.0" r="3.3" fill="#a04b00"/>
+<circle cx="395.5" cy="233.0" r="3.3" fill="#a04b00"/>
+<circle cx="454.0" cy="233.0" r="3.3" fill="#a04b00"/>
+<circle cx="512.5" cy="233.0" r="3.3" fill="#a04b00"/>
+<circle cx="580.9" cy="233.0" r="3.3" fill="#a04b00"/>
+<circle cx="629.5" cy="233.0" r="3.3" fill="#a04b00"/>
+<circle cx="688.0" cy="233.0" r="3.3" fill="#a04b00"/>
+<circle cx="805.0" cy="233.0" r="3.3" fill="#a04b00"/>
+<text x="24" y="295" font-size="15" font-weight="700">128 × 576</text>
+<text x="24" y="317" font-size="12">864 KiB baseline</text>
+<path d="M 220.0 277.0 H 278.5 V 277.0 H 337.0 V 277.0 H 395.5 V 277.0 H 454.0 V 277.0 H 512.5 V 277.0 H 580.9 V 317.0 H 629.5 V 317.0 H 688.0 V 317.0 H 805.0 V 317.0" stroke="#6937a5" stroke-width="3" fill="none"/>
+<circle cx="220.0" cy="277.0" r="3.3" fill="#6937a5"/>
+<circle cx="278.5" cy="277.0" r="3.3" fill="#6937a5"/>
+<circle cx="337.0" cy="277.0" r="3.3" fill="#6937a5"/>
+<circle cx="395.5" cy="277.0" r="3.3" fill="#6937a5"/>
+<circle cx="454.0" cy="277.0" r="3.3" fill="#6937a5"/>
+<circle cx="512.5" cy="277.0" r="3.3" fill="#6937a5"/>
+<circle cx="580.9" cy="317.0" r="3.3" fill="#6937a5"/>
+<circle cx="629.5" cy="317.0" r="3.3" fill="#6937a5"/>
+<circle cx="688.0" cy="317.0" r="3.3" fill="#6937a5"/>
+<circle cx="805.0" cy="317.0" r="3.3" fill="#6937a5"/>
+<text x="510" y="399" font-size="14" text-anchor="middle">Scratch budget (bytes, log scale)</text>
+<text x="24" y="420" font-size="12">Each panel spans zero to the workload’s unfused traffic.</text>
+</g>
+</svg>
