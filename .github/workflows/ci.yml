@@ -1,0 +1,31 @@
+name: Build and verify
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  linux:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install LLVM and MLIR 19
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ninja-build llvm-19-dev libmlir-19-dev mlir-19-tools
+      - name: Build the optimizer
+        run: |
+          cmake -S . -B build -G Ninja -DMLIR_DIR=/usr/lib/llvm-19/lib/cmake/mlir
+          cmake --build build --parallel 2
+      - name: Verify the rewrite and CPU results
+        run: ctest --test-dir build --output-on-failure
+      - name: Reproduce the demo and the sweep
+        run: |
+          python3 scripts/demo.py
+          python3 scripts/sweep.py
+          python3 scripts/plot.py out/sweep.csv out/traffic.svg
+          diff -u results/sweep.csv out/sweep.csv
+          diff -u results/traffic.svg out/traffic.svg
