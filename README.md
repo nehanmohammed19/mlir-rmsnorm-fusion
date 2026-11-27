@@ -72,6 +72,3 @@ python3 scripts/sweep.py
 python3 scripts/plot.py out/sweep.csv out/traffic.svg
 ```
 
-[Sweep data](results/sweep.csv) ·
-[MLIR Linalg dialect](https://mlir.llvm.org/docs/Dialects/Linalg/) ·
-[CUDA inference runtime that motivated the example](https://github.com/nehanmohammed19/cuda-inference-serving-runtime)
